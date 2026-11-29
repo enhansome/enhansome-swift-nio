@@ -16,10 +16,10 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T15:08:17Z",
-            "open_issues": 754,
+            "open_issues": 755,
             "owner": "netty",
             "repo": "netty",
-            "stars": 35069,
+            "stars": 35073,
             "topics": []
           },
           "first_seen": "2026-08-28T22:35:55.280Z"
@@ -75,7 +75,7 @@
                 "open_issues": 91,
                 "owner": "vapor",
                 "repo": "vapor",
-                "stars": 26229,
+                "stars": 26231,
                 "topics": [
                   "framework",
                   "http",
@@ -229,7 +229,7 @@
                 "open_issues": 39,
                 "owner": "apple",
                 "repo": "swift-nio-http2",
-                "stars": 503,
+                "stars": 504,
                 "topics": [
                   "async",
                   "beta",
@@ -308,7 +308,7 @@
                 "open_issues": 31,
                 "owner": "apple",
                 "repo": "swift-nio-extras",
-                "stars": 250,
+                "stars": 251,
                 "topics": [
                   "swift5",
                   "swiftnio"
@@ -460,7 +460,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:30:37.509Z",
+    "last_updated": "2026-11-29T20:51:11.635Z",
     "original_repository_info": {
       "archived": false,
       "description": "📖 A collaborative list of all things Swift NIO",
